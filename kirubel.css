@@ -1,0 +1,151 @@
+/* Kirubel's Techno-Minimalist CSS - Updated Style */
+:root {
+  --bg: #0a0a0a;
+  --text: #ffffff;
+  --accent: #eaff00; /* Neon Yellow */
+  --muted: #444444;
+  --border: #222222;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'Space Grotesk', sans-serif;
+  line-height: 1.4;
+}
+
+/* Navbar */
+nav {
+  padding: 20px 60px;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  font-family: 'Space Mono', monospace;
+  text-transform: lowercase;
+  font-size: 0.75rem;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+nav a.active {
+  color: var(--accent);
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 400px 1fr;
+  min-height: 90vh;
+}
+
+aside {
+  background: #111;
+  padding: 60px;
+  border-right: 1px solid var(--border);
+}
+
+main {
+  padding: 100px;
+}
+
+h1 {
+  font-size: 6rem;
+  font-weight: 700;
+  letter-spacing: -4px;
+  line-height: 0.85;
+  margin: 0 0 40px 0;
+  text-transform: uppercase;
+  color: var(--text);
+}
+
+.profile-pic {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  filter: grayscale(1) contrast(1.4);
+  margin-bottom: 40px;
+  border: 1px solid var(--border);
+}
+
+h2 {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-top: 60px;
+  margin-bottom: 25px;
+  color: var(--accent);
+}
+
+.intro {
+  font-size: 2rem;
+  font-weight: 500;
+  max-width: 650px;
+  margin-bottom: 80px;
+  border-left: 8px solid var(--accent);
+  padding-left: 30px;
+}
+
+.grid-data {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 60px;
+}
+
+.data-card h3 {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 10px 0;
+}
+
+.data-card p {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.social-links {
+  margin-top: 80px;
+}
+
+.social-links a {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 2.5rem;
+  display: block;
+  line-height: 1.1;
+}
+
+.social-links a:hover {
+  color: var(--accent);
+}
+
+.foot-note {
+  margin-top: 100px;
+  font-size: 0.8rem;
+  color: var(--muted);
+  font-family: 'Space Mono', monospace;
+}
+
+@media (max-width: 1100px) {
+  .layout { grid-template-columns: 1fr; }
+  main { padding: 40px; }
+  h1 { font-size: 4rem; }
+  aside { padding: 40px; }
+}
